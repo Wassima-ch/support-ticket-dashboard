@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.npm-cache/
+.qodo/
+.uipath/
+
+.env
+.env.*
+!.env.example
+uipath.json
+
+*.log
+.DS_Store
+Thumbs.db
