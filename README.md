@@ -2,7 +2,11 @@
 
 A React + TypeScript dashboard for viewing and managing support tickets stored in a UiPath Data Fabric entity. Sign in with UiPath OAuth to explore ticket trends, find delayed work, and review or create tickets.
 
-![Support Ticket Dashboard sign-in screen](./docs/images/sign-in.png)
+## Dashboard preview
+
+![Support Ticket Dashboard overview](./screenshots/dashboard-demo.gif)
+
+The preview shows aggregate ticket metrics and trends; ticket subjects and agent details are excluded.
 
 ## Features
 
