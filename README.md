@@ -4,7 +4,7 @@ A React + TypeScript dashboard for viewing and managing support tickets stored i
 
 ## Screenshots
 
-These screenshots show the sign-in flow, dashboard, ticket list, and new-ticket form. Agent labels are redacted, and ticket rows are omitted to avoid publishing customer or ticket details.
+These screenshots show the full sign-in flow, dashboard sections, ticket list, and new-ticket form using synthetic demo data.
 
 ### Sign in
 
@@ -12,19 +12,19 @@ These screenshots show the sign-in flow, dashboard, ticket list, and new-ticket 
 
 ### Dashboard overview
 
-![Dashboard metrics, blockers, and ticket age](./screenshots/dashboard-overview.png)
+![Dashboard overview](./screenshots/dashboard1.png)
 
 ### Dashboard analytics
 
-![Agent workload with identities redacted and average resolution by category](./screenshots/dashboard-analytics.png)
+![Dashboard analytics](./screenshots/dashboard2.png)
 
 ### Ticket list
 
-![Ticket search and table headings](./screenshots/ticket-list.png)
+![Ticket list](./screenshots/dashboard3.png)
 
 ### New ticket
 
-![Blank new-ticket form](./screenshots/new-ticket-form.png)
+![New-ticket form](<./screenshots/new ticket.png>)
 
 ## Features
 
